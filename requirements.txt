@@ -1,0 +1,4 @@
+praw>=7.7
+anthropic>=0.39
+pyyaml>=6.0
+openpyxl>=3.1
